@@ -1,0 +1,6 @@
+{
+  "name": "Educational Resource Studio",
+  "description": "Engaging, scaffolded Maths and Science worksheets for students aged 10-15 powered by AI-guided explanation builders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
